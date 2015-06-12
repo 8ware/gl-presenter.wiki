@@ -10,13 +10,13 @@ Comments/Notes for Slides
 * Replace comment DSL with JSON and/or (Micro)XML
   * Define interface
   * Implement for JSON first
-  * use SAX for XML
+  * Use SAX for XML
 * Provide LaTeX package to generate comment file from LaTeX sources
+  * Consider that the generated slide numbers do not coincide with the program's page counter
+* Add more examples and create/improve documentation
 
 Miscellaneous
 -------------
-* Move source files to `src` and `include` directory
-* Start timer on second slide (instead of starting it immediately)
 * Config file (*)
 * Debian packages (*)
 * Android >= 4.2 port using external display stuff, see [[1][]] (*)
