@@ -15,6 +15,8 @@ Comments/Notes for Slides
 
 Miscellaneous
 -------------
+* Move source files to `src` and `include` directory
+* Start timer on second slide (instead of starting it immediately)
 * Config file (*)
 * Debian packages (*)
 * Android >= 4.2 port using external display stuff, see [[1][]] (*)
